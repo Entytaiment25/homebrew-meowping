@@ -1,17 +1,17 @@
 class Meowping < Formula
   desc "Ping utility written in Rust, focused on being size efficient and fast"
   homepage "https://github.com/Entytaiment25/meowping"
-  version "2.0.24"
+  version "2.0.26"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Entytaiment25/meowping/releases/download/2.0.24/meowping-2.0.24-aarch64-apple-darwin.tar.gz"
-      sha256 "f4723c2cd932344db5de46d891066d7c2974d5d9f9f8bcb85ffd410624a79b3a"
+      url "https://github.com/Entytaiment25/meowping/releases/download/2.0.26/meowping-2.0.26-aarch64-apple-darwin.tar.gz"
+      sha256 "0b610498fe2cad44ea7d9d155c2456d95986a80303b5f52ca3b63f203d2dd103"
     end
     on_intel do
-      url "https://github.com/Entytaiment25/meowping/releases/download/2.0.24/meowping-2.0.24-x86_64-apple-darwin.tar.gz"
-      sha256 "1c4b639e9a9ad347fbbf0a742363af651777b3fd59665c2ed86c8aa590127127"
+      url "https://github.com/Entytaiment25/meowping/releases/download/2.0.26/meowping-2.0.26-x86_64-apple-darwin.tar.gz"
+      sha256 "fd62476adc8afb2368e3926b6c83f43219240d51c31576065cdbac6071c7ef0e"
     end
   end
 
